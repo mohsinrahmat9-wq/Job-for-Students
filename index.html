@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Jobs for Students</title>
+    <title>Jobs for Students - Global & Local Opportunities</title>
     <style>
         html {
             scroll-behavior: smooth;
@@ -17,7 +17,7 @@
         }
         /* Header Section */
         header {
-            background-color: #0b3d91;
+            background: linear-gradient(135deg, #0b3d91, #1e56b5);
             color: white;
             text-align: center;
             padding: 35px 20px;
@@ -30,7 +30,7 @@
         header p {
             margin: 8px 0 0;
             font-size: 16px;
-            opacity: 0.9;
+            opacity: 0.95;
         }
         /* Navigation Menu */
         nav {
@@ -45,9 +45,9 @@
         nav a {
             color: #0b3d91;
             text-decoration: none;
-            margin: 0 15px;
+            margin: 0 12px;
             font-weight: bold;
-            font-size: 16px;
+            font-size: 15px;
         }
         nav a:hover {
             color: #ff6b00;
@@ -55,7 +55,7 @@
         /* Hero Section */
         .hero {
             text-align: center;
-            padding: 60px 20px;
+            padding: 55px 20px;
             background-color: #eef3f8;
         }
         .hero h2 {
@@ -68,17 +68,19 @@
             color: #555;
             margin-bottom: 25px;
         }
+        /* Buttons */
         .btn {
             background-color: #0b3d91;
             color: white;
-            padding: 12px 25px;
+            padding: 11px 22px;
             text-decoration: none;
             border-radius: 5px;
             font-weight: bold;
             display: inline-block;
             border: none;
             cursor: pointer;
-            font-size: 15px;
+            font-size: 14px;
+            margin: 5px;
         }
         .btn:hover {
             background-color: #082b68;
@@ -89,6 +91,20 @@
         }
         .btn-whatsapp:hover {
             background-color: #1ebe57;
+        }
+        .btn-facebook {
+            background-color: #1877F2;
+            color: white;
+        }
+        .btn-facebook:hover {
+            background-color: #145dbf;
+        }
+        .btn-orange {
+            background-color: #ff6b00;
+            color: white;
+        }
+        .btn-orange:hover {
+            background-color: #e05e00;
         }
         /* Container */
         .container {
@@ -113,6 +129,10 @@
             justify-content: space-between;
             align-items: center;
             flex-wrap: wrap;
+            border-left: 5px solid #0b3d91;
+        }
+        .job-info {
+            max-width: 65%;
         }
         .job-info h3 {
             margin: 0 0 8px;
@@ -122,6 +142,47 @@
             margin: 0;
             color: #666;
             font-size: 14px;
+        }
+        .badge {
+            background: #e1ecf4;
+            color: #0b3d91;
+            padding: 3px 8px;
+            border-radius: 4px;
+            font-size: 12px;
+            font-weight: bold;
+            display: inline-block;
+            margin-bottom: 6px;
+        }
+        /* CV Service Section */
+        .cv-section {
+            background: linear-gradient(135deg, #fff8f0, #ffedd8);
+            border: 2px solid #ff6b00;
+            border-radius: 10px;
+            padding: 30px 25px;
+            margin: 45px 0;
+            text-align: center;
+        }
+        .cv-section h2 {
+            color: #d95300;
+            margin-top: 0;
+        }
+        .cv-features {
+            display: flex;
+            justify-content: center;
+            gap: 15px;
+            flex-wrap: wrap;
+            margin: 20px 0;
+        }
+        .cv-box {
+            background: white;
+            padding: 15px;
+            border-radius: 8px;
+            width: 240px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.06);
+        }
+        .cv-box h4 {
+            margin: 0 0 8px;
+            color: #0b3d91;
         }
         /* Form Section */
         .form-box {
@@ -149,7 +210,7 @@
         .contact-box {
             background: #0b3d91;
             color: white;
-            padding: 30px 20px;
+            padding: 35px 20px;
             text-align: center;
             border-radius: 8px;
             margin-top: 40px;
@@ -162,6 +223,12 @@
             margin-top: 40px;
             font-size: 14px;
         }
+        @media (max-width: 600px) {
+            .job-info {
+                max-width: 100%;
+                margin-bottom: 12px;
+            }
+        }
     </style>
 </head>
 <body>
@@ -169,13 +236,14 @@
     <!-- Top Header -->
     <header id="home">
         <h1>JOBS FOR STUDENTS</h1>
-        <p>Your Future Starts Here | Contact: +92 333 4720847</p>
+        <p>Your Future Starts Here | WhatsApp: +92 333 4720847</p>
     </header>
 
     <!-- Working Navigation Menu -->
     <nav>
         <a href="#home">Home</a>
-        <a href="#jobs">Jobs</a>
+        <a href="#jobs">Latest Jobs</a>
+        <a href="#cv-service">CV Service</a>
         <a href="#post-job">Post a Job</a>
         <a href="#contact">Contact</a>
     </nav>
@@ -183,77 +251,64 @@
     <!-- Hero Section -->
     <div class="hero">
         <h2>Find Your Dream Opportunity</h2>
-        <p>Explore Part-Time, Internship & Remote Jobs for Students</p>
+        <p>Explore Part-Time, Internship & Remote Jobs for Students Worldwide</p>
         <a href="#jobs" class="btn">Explore Jobs Now</a>
+        <!-- نیچے دیے گئے لنک میں اپنے فیس بک پیج کا اصل لنک لگائیں -->
+        <a href="https://facebook.com" target="_blank" class="btn btn-facebook">Follow on Facebook</a>
     </div>
 
     <div class="container">
         
         <!-- Jobs Section -->
-        <h2 id="jobs" class="section-title">Latest Jobs</h2>
+        <h2 id="jobs" class="section-title">Latest Student Jobs</h2>
 
         <div class="job-card">
             <div class="job-info">
-                <h3>Part-Time Data Entry Operator</h3>
-                <p>Remote / Work from Home • Flexible Hours • Students Welcome</p>
+                <span class="badge">Remote • Part-Time</span>
+                <h3>Data Entry & Typing Operator</h3>
+                <p>Work from Home • Flexible Hours • No Prior Experience Required</p>
             </div>
             <a href="https://wa.me" target="_blank" class="btn btn-whatsapp">Apply on WhatsApp</a>
         </div>
 
         <div class="job-card">
             <div class="job-info">
-                <h3>Social Media Content Assistant</h3>
-                <p>Remote • 2-3 Hours Daily • Basic Canva & Facebook Knowledge</p>
+                <span class="badge">Social Media • 2-3 Hrs/Day</span>
+                <h3>Facebook & Instagram Page Assistant</h3>
+                <p>Remote • Basic Canva & Posting Skills • Ideal for College/University Students</p>
             </div>
             <a href="https://wa.me" target="_blank" class="btn btn-whatsapp">Apply on WhatsApp</a>
         </div>
 
         <div class="job-card">
             <div class="job-info">
-                <h3>Online Customer Support Representative</h3>
-                <p>Part-Time • Evening Shift • Good Communication Skills</p>
+                <span class="badge">Evening Shift • Online</span>
+                <h3>Customer Support & Chat Representative</h3>
+                <p>Part-Time • Good English Communication • Training Provided</p>
             </div>
             <a href="https://wa.me" target="_blank" class="btn btn-whatsapp">Apply on WhatsApp</a>
         </div>
 
-        <!-- Post a Job Section -->
-        <h2 id="post-job" class="section-title" style="margin-top: 50px;">Post a New Job</h2>
-        <div class="form-box">
-            <form onsubmit="alert('Thank you! Your job request has been submitted for review.'); return false;">
-                <div class="form-group">
-                    <label>Job Title</label>
-                    <input type="text" placeholder="e.g. Graphic Designer Intern" required>
-                </div>
-                <div class="form-group">
-                    <label>Job Type</label>
-                    <select>
-                        <option>Part-Time</option>
-                        <option>Remote / Online</option>
-                        <option>Internship</option>
-                        <option>Full-Time</option>
-                    </select>
-                </div>
-                <div class="form-group">
-                    <label>Job Details & Requirements</label>
-                    <textarea rows="4" placeholder="Write job description here..." required></textarea>
-                </div>
-                <button type="submit" class="btn">Submit Job</button>
-            </form>
+        <div class="job-card">
+            <div class="job-info">
+                <span class="badge">Internship • Paid</span>
+                <h3>Digital Marketing & Affiliate Intern</h3>
+                <p>Learn & Earn • Remote Opportunity • Certificate + Commission</p>
+            </div>
+            <a href="https://wa.me" target="_blank" class="btn btn-whatsapp">Apply on WhatsApp</a>
         </div>
 
-        <!-- Contact Section -->
-        <div id="contact" class="contact-box">
-            <h2>Contact Us</h2>
-            <p>Have questions or need help finding a student job? Reach out directly!</p>
-            <p style="font-size: 18px; font-weight: bold;">Phone / WhatsApp: +92 333 4720847</p>
-            <a href="https://wa.me" target="_blank" class="btn btn-whatsapp">Chat on WhatsApp</a>
+        <div class="job-card">
+            <div class="job-info">
+                <span class="badge">Freelance • Flexible</span>
+                <h3>Content Writer & Assignment Helper</h3>
+                <p>Work Anytime • Strong English Writing Skills • Per-Project Payment</p>
+            </div>
+            <a href="https://wa.me" target="_blank" class="btn btn-whatsapp">Apply on WhatsApp</a>
         </div>
 
-    </div>
-
-    <footer>
-        &copy; 2026 Jobs for Students. All Rights Reserved.
-    </footer>
-
-</body>
-</html>
+        <div class="job-card">
+            <div class="job-info">
+                <span class="badge">Part-Time • Weekend/Evening</span>
+                <h3>Online Tutor (English, Math & Science)</h3>
+                <p>Teach School Students Online via Zoom • Flexible Schedule</p>
