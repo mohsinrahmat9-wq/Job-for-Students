@@ -1,231 +1,259 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Jobs for Students - Career & Opportunities</title>
-  <style>
-    * {
-      box-sizing: border-box;
-      margin: 0;
-      padding: 0;
-      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-    }
-    body {
-      background-color: #f4f7fb;
-      color: #222;
-      line-height: 1.6;
-    }
-    /* Header Banner */
-    header {
-      background: linear-gradient(135deg, #1e3c72 0%, #2a5298 100%);
-      color: #fff;
-      text-align: center;
-      padding: 50px 20px;
-      border-bottom-left-radius: 25px;
-      border-bottom-right-radius: 25px;
-      box-shadow: 0 4px 15px rgba(0,0,0,0.1);
-    }
-    header h1 {
-      font-size: 2.3rem;
-      margin-bottom: 10px;
-    }
-    header p {
-      font-size: 1.1rem;
-      max-width: 600px;
-      margin: 0 auto 20px;
-      opacity: 0.95;
-    }
-    .fb-btn {
-      display: inline-block;
-      background-color: #ff9800;
-      color: #fff;
-      padding: 12px 26px;
-      border-radius: 30px;
-      text-decoration: none;
-      font-weight: bold;
-      font-size: 1rem;
-      box-shadow: 0 4px 10px rgba(0,0,0,0.2);
-    }
-    .container {
-      max-width: 950px;
-      margin: 30px auto;
-      padding: 0 20px;
-    }
-    .section-title {
-      font-size: 1.5rem;
-      color: #1e3c72;
-      margin-bottom: 15px;
-      border-left: 5px solid #ff9800;
-      padding-left: 12px;
-    }
-    /* Cards Grid */
-    .grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(270px, 1fr));
-      gap: 20px;
-      margin-bottom: 40px;
-    }
-    .card {
-      background: #fff;
-      border-radius: 15px;
-      padding: 22px;
-      box-shadow: 0 4px 12px rgba(0,0,0,0.06);
-      border-top: 5px solid #2a5298;
-      display: flex;
-      flex-direction: column;
-      justify-content: space-between;
-    }
-    .card.accent {
-      border-top-color: #e91e63;
-    }
-    .badge {
-      display: inline-block;
-      background: #e3f2fd;
-      color: #1565c0;
-      font-size: 0.8rem;
-      font-weight: bold;
-      padding: 4px 10px;
-      border-radius: 12px;
-      margin-bottom: 10px;
-      width: fit-content;
-    }
-    .card h3 {
-      font-size: 1.2rem;
-      margin-bottom: 8px;
-      color: #111;
-    }
-    .card p {
-      font-size: 0.95rem;
-      color: #555;
-      margin-bottom: 18px;
-    }
-    .btn {
-      display: block;
-      text-align: center;
-      background-color: #2a5298;
-      color: #fff;
-      padding: 10px;
-      border-radius: 8px;
-      text-decoration: none;
-      font-weight: bold;
-    }
-    .btn.pink {
-      background-color: #e91e63;
-    }
-    /* CV Service Box */
-    .cv-box {
-      background: linear-gradient(135deg, #00b09b 0%, #96c93d 100%);
-      color: #fff;
-      border-radius: 18px;
-      padding: 35px 25px;
-      text-align: center;
-      margin-bottom: 40px;
-      box-shadow: 0 6px 18px rgba(0,176,155,0.25);
-    }
-    .cv-box h2 {
-      font-size: 1.8rem;
-      margin-bottom: 10px;
-    }
-    .cv-box p {
-      font-size: 1.05rem;
-      max-width: 650px;
-      margin: 0 auto 20px;
-    }
-    .whatsapp-btn {
-      display: inline-block;
-      background-color: #fff;
-      color: #00897b;
-      padding: 14px 30px;
-      border-radius: 30px;
-      text-decoration: none;
-      font-weight: bold;
-      font-size: 1.05rem;
-      box-shadow: 0 4px 12px rgba(0,0,0,0.15);
-    }
-    footer {
-      text-align: center;
-      padding: 20px;
-      color: #666;
-      font-size: 0.9rem;
-    }
-  </style>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jobs for Students</title>
+    <style>
+        html {
+            scroll-behavior: smooth;
+        }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f4f7f6;
+            color: #333;
+        }
+        /* Header Section */
+        header {
+            background-color: #0b3d91;
+            color: white;
+            text-align: center;
+            padding: 35px 20px;
+        }
+        header h1 {
+            margin: 0;
+            font-size: 32px;
+            letter-spacing: 1px;
+        }
+        header p {
+            margin: 8px 0 0;
+            font-size: 16px;
+            opacity: 0.9;
+        }
+        /* Navigation Menu */
+        nav {
+            background-color: #ffffff;
+            padding: 15px;
+            text-align: center;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+        nav a {
+            color: #0b3d91;
+            text-decoration: none;
+            margin: 0 15px;
+            font-weight: bold;
+            font-size: 16px;
+        }
+        nav a:hover {
+            color: #ff6b00;
+        }
+        /* Hero Section */
+        .hero {
+            text-align: center;
+            padding: 60px 20px;
+            background-color: #eef3f8;
+        }
+        .hero h2 {
+            font-size: 28px;
+            margin-bottom: 10px;
+            color: #1a1a1a;
+        }
+        .hero p {
+            font-size: 17px;
+            color: #555;
+            margin-bottom: 25px;
+        }
+        .btn {
+            background-color: #0b3d91;
+            color: white;
+            padding: 12px 25px;
+            text-decoration: none;
+            border-radius: 5px;
+            font-weight: bold;
+            display: inline-block;
+            border: none;
+            cursor: pointer;
+            font-size: 15px;
+        }
+        .btn:hover {
+            background-color: #082b68;
+        }
+        .btn-whatsapp {
+            background-color: #25D366;
+            color: white;
+        }
+        .btn-whatsapp:hover {
+            background-color: #1ebe57;
+        }
+        /* Container */
+        .container {
+            max-width: 900px;
+            margin: 30px auto;
+            padding: 0 20px;
+        }
+        .section-title {
+            border-bottom: 2px solid #0b3d91;
+            padding-bottom: 8px;
+            margin-bottom: 20px;
+            color: #0b3d91;
+        }
+        /* Job Cards */
+        .job-card {
+            background: white;
+            padding: 20px;
+            margin-bottom: 15px;
+            border-radius: 8px;
+            box-shadow: 0 2px 6px rgba(0,0,0,0.08);
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+        }
+        .job-info h3 {
+            margin: 0 0 8px;
+            color: #222;
+        }
+        .job-info p {
+            margin: 0;
+            color: #666;
+            font-size: 14px;
+        }
+        /* Form Section */
+        .form-box {
+            background: white;
+            padding: 25px;
+            border-radius: 8px;
+            box-shadow: 0 2px 6px rgba(0,0,0,0.08);
+        }
+        .form-group {
+            margin-bottom: 15px;
+        }
+        .form-group label {
+            display: block;
+            margin-bottom: 5px;
+            font-weight: bold;
+        }
+        .form-group input, .form-group select, .form-group textarea {
+            width: 100%;
+            padding: 10px;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+            box-sizing: border-box;
+        }
+        /* Contact & Footer */
+        .contact-box {
+            background: #0b3d91;
+            color: white;
+            padding: 30px 20px;
+            text-align: center;
+            border-radius: 8px;
+            margin-top: 40px;
+        }
+        footer {
+            text-align: center;
+            padding: 20px;
+            background: #222;
+            color: #aaa;
+            margin-top: 40px;
+            font-size: 14px;
+        }
+    </style>
 </head>
 <body>
 
-  <header>
-    <h1>🎓 Jobs for Students</h1>
-    <p>Daily Part-Time Jobs, Remote Internships, Free Career Guides & International CV Services for Students.</p>
-    <a href="https://facebook.com" target="_blank" class="fb-btn">Follow Our Facebook Page</a>
-  </header>
+    <!-- Top Header -->
+    <header id="home">
+        <h1>JOBS FOR STUDENTS</h1>
+        <p>Your Future Starts Here | Contact: +92 333 4720847</p>
+    </header>
 
-  <div class="container">
+    <!-- Working Navigation Menu -->
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#jobs">Jobs</a>
+        <a href="#post-job">Post a Job</a>
+        <a href="#contact">Contact</a>
+    </nav>
 
-    <!-- Latest Jobs Section -->
-    <h2 class="section-title">🔥 Latest Student Opportunities</h2>
-    <div class="grid">
-      <div class="card">
-        <div>
-          <span class="badge">Remote / Work From Home</span>
-          <h3>Part-Time Customer Support</h3>
-          <p>Flexible evening shifts ideal for university & college students. Basic English communication required.</p>
-        </div>
-        <a href="#apply-link-1" class="btn">Apply Now →</a>
-      </div>
-
-      <div class="card">
-        <div>
-          <span class="badge">Internship</span>
-          <h3>Junior Admin & Data Entry</h3>
-          <p>Paid entry-level internship with certificate upon completion. Great for building work experience.</p>
-        </div>
-        <a href="#apply-link-2" class="btn">Apply Now →</a>
-      </div>
-
-      <div class="card">
-        <div>
-          <span class="badge">Weekend Role</span>
-          <h3>Retail & Event Promoter</h3>
-          <p>Weekend shifts available for energetic students looking to earn extra income while studying.</p>
-        </div>
-        <a href="#apply-link-3" class="btn">Apply Now →</a>
-      </div>
+    <!-- Hero Section -->
+    <div class="hero">
+        <h2>Find Your Dream Opportunity</h2>
+        <p>Explore Part-Time, Internship & Remote Jobs for Students</p>
+        <a href="#jobs" class="btn">Explore Jobs Now</a>
     </div>
 
-    <!-- Affiliate / Free Courses Section -->
-    <h2 class="section-title">🚀 Free Career Guides & Skill Tools</h2>
-    <div class="grid">
-      <div class="card accent">
-        <div>
-          <span class="badge">Recommended Tool</span>
-          <h3>Free Online Skill Certificates</h3>
-          <p>Boost your resume with globally recognized free courses in Digital Marketing, Excel & Communication.</p>
-        </div>
-        <a href="#affiliate-link-1" class="btn pink">Start Learning Free →</a>
-      </div>
+    <div class="container">
+        
+        <!-- Jobs Section -->
+        <h2 id="jobs" class="section-title">Latest Jobs</h2>
 
-      <div class="card accent">
-        <div>
-          <span class="badge">Student Guide</span>
-          <h3>How to Pass Your First Interview</h3>
-          <p>Download our step-by-step checklist of top interview questions and answers for freshers.</p>
+        <div class="job-card">
+            <div class="job-info">
+                <h3>Part-Time Data Entry Operator</h3>
+                <p>Remote / Work from Home • Flexible Hours • Students Welcome</p>
+            </div>
+            <a href="https://wa.me" target="_blank" class="btn btn-whatsapp">Apply on WhatsApp</a>
         </div>
-        <a href="#affiliate-link-2" class="btn pink">Get Free Guide →</a>
-      </div>
+
+        <div class="job-card">
+            <div class="job-info">
+                <h3>Social Media Content Assistant</h3>
+                <p>Remote • 2-3 Hours Daily • Basic Canva & Facebook Knowledge</p>
+            </div>
+            <a href="https://wa.me" target="_blank" class="btn btn-whatsapp">Apply on WhatsApp</a>
+        </div>
+
+        <div class="job-card">
+            <div class="job-info">
+                <h3>Online Customer Support Representative</h3>
+                <p>Part-Time • Evening Shift • Good Communication Skills</p>
+            </div>
+            <a href="https://wa.me" target="_blank" class="btn btn-whatsapp">Apply on WhatsApp</a>
+        </div>
+
+        <!-- Post a Job Section -->
+        <h2 id="post-job" class="section-title" style="margin-top: 50px;">Post a New Job</h2>
+        <div class="form-box">
+            <form onsubmit="alert('Thank you! Your job request has been submitted for review.'); return false;">
+                <div class="form-group">
+                    <label>Job Title</label>
+                    <input type="text" placeholder="e.g. Graphic Designer Intern" required>
+                </div>
+                <div class="form-group">
+                    <label>Job Type</label>
+                    <select>
+                        <option>Part-Time</option>
+                        <option>Remote / Online</option>
+                        <option>Internship</option>
+                        <option>Full-Time</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label>Job Details & Requirements</label>
+                    <textarea rows="4" placeholder="Write job description here..." required></textarea>
+                </div>
+                <button type="submit" class="btn">Submit Job</button>
+            </form>
+        </div>
+
+        <!-- Contact Section -->
+        <div id="contact" class="contact-box">
+            <h2>Contact Us</h2>
+            <p>Have questions or need help finding a student job? Reach out directly!</p>
+            <p style="font-size: 18px; font-weight: bold;">Phone / WhatsApp: +92 333 4720847</p>
+            <a href="https://wa.me" target="_blank" class="btn btn-whatsapp">Chat on WhatsApp</a>
+        </div>
+
     </div>
 
-    <!-- International CV Service Section -->
-    <div class="cv-box">
-      <h2>📄 Need an International-Standard CV?</h2>
-      <p>Stand out to employers worldwide! We design modern, ATS-friendly CVs and cover letters tailored for students and fresh graduates.</p>
-      <a href="https://wa.me." target="_blank" class="whatsapp-btn">Order Your CV on WhatsApp 💬</a>
-    </div>
-
-  </div>
-
-  <footer>
-    © 2026 Jobs for Students | Helping Students Build Better Careers
-  </footer>
+    <footer>
+        &copy; 2026 Jobs for Students. All Rights Reserved.
+    </footer>
 
 </body>
 </html>
