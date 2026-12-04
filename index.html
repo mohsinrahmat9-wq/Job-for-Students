@@ -3,79 +3,139 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Job for Students - Apply Now</title>
+  <title>Job for Students - Find Part-Time & Flexible Jobs</title>
   <script src="https://jsdelivr.net"></script>
   <style>
     * { box-sizing: border-box; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; }
-    body { background-color: #f0f4f8; margin: 0; padding: 20px; display: flex; justify-content: center; align-items: center; min-height: 100vh; }
-    .container { background: #ffffff; max-width: 500px; width: 100%; padding: 30px; border-radius: 12px; box-shadow: 0 8px 24px rgba(0,0,0,0.1); }
-    .header { text-align: center; margin-bottom: 25px; }
-    .header h1 { color: #1e3a8a; margin: 0 0 8px; font-size: 26px; }
-    .header p { color: #64748b; margin: 0; font-size: 14px; }
-    .form-group { margin-bottom: 18px; }
-    label { display: block; margin-bottom: 6px; font-weight: 600; color: #334155; font-size: 14px; }
-    input, select { width: 100%; padding: 12px; border: 1px solid #cbd5e1; border-radius: 8px; font-size: 15px; outline: none; transition: border 0.2s; }
+    body { background-color: #f1f5f9; margin: 0; padding: 0; color: #1e293b; }
+    .navbar { background-color: #1e3a8a; color: white; padding: 18px 20px; text-align: center; box-shadow: 0 2px 10px rgba(0,0,0,0.1); }
+    .navbar h1 { margin: 0; font-size: 26px; }
+    .navbar p { margin: 5px 0 0; font-size: 14px; color: #cbd5e1; }
+    .main-wrapper { max-width: 900px; margin: 30px auto; padding: 0 15px; display: grid; grid-template-columns: 1fr; gap: 30px; }
+    @media (min-width: 768px) { .main-wrapper { grid-template-columns: 1.2fr 1fr; align-items: start; } }
+    
+    /* Jobs Section */
+    .section-title { font-size: 20px; color: #0f172a; margin-bottom: 15px; border-left: 4px solid #2563eb; padding-left: 10px; }
+    .job-card { background: white; padding: 20px; border-radius: 10px; box-shadow: 0 4px 12px rgba(0,0,0,0.05); margin-bottom: 15px; border: 1px solid #e2e8f0; }
+    .job-card h3 { margin: 0 0 8px; color: #1e3a8a; font-size: 18px; }
+    .job-meta { font-size: 13px; color: #64748b; margin-bottom: 10px; }
+    .job-desc { font-size: 14px; color: #475569; margin-bottom: 15px; line-height: 1.5; }
+    .apply-btn { background-color: #eff6ff; color: #1d4ed8; border: 1px solid #bfdbfe; padding: 8px 16px; border-radius: 6px; font-weight: 600; cursor: pointer; font-size: 14px; }
+    .apply-btn:hover { background-color: #2563eb; color: white; }
+
+    /* Form Section */
+    .form-box { background: white; padding: 25px; border-radius: 12px; box-shadow: 0 8px 24px rgba(0,0,0,0.08); position: sticky; top: 20px; }
+    .form-box h2 { margin: 0 0 5px; color: #1e3a8a; font-size: 22px; }
+    .form-box p { margin: 0 0 20px; color: #64748b; font-size: 13px; }
+    .form-group { margin-bottom: 15px; }
+    label { display: block; margin-bottom: 5px; font-weight: 600; color: #334155; font-size: 13px; }
+    input, select { width: 100%; padding: 10px 12px; border: 1px solid #cbd5e1; border-radius: 8px; font-size: 14px; outline: none; }
     input:focus, select:focus { border-color: #2563eb; }
-    button { width: 100%; padding: 14px; background-color: #2563eb; color: white; border: none; border-radius: 8px; font-size: 16px; font-weight: bold; cursor: pointer; transition: background 0.2s; }
-    button:hover { background-color: #1d4ed8; }
-    button:disabled { background-color: #94a3b8; cursor: not-allowed; }
-    #statusMessage { margin-top: 15px; text-align: center; font-weight: 600; font-size: 14px; padding: 10px; border-radius: 6px; display: none; }
+    .submit-btn { width: 100%; padding: 13px; background-color: #2563eb; color: white; border: none; border-radius: 8px; font-size: 15px; font-weight: bold; cursor: pointer; }
+    .submit-btn:hover { background-color: #1d4ed8; }
+    .submit-btn:disabled { background-color: #94a3b8; cursor: not-allowed; }
+    #statusMessage { margin-top: 15px; text-align: center; font-weight: 600; font-size: 13px; padding: 10px; border-radius: 6px; display: none; }
     .success { background-color: #dcfce7; color: #166534; display: block !important; }
     .error { background-color: #fee2e2; color: #991b1b; display: block !important; }
   </style>
 </head>
 <body>
 
-<div class="container">
-  <div class="header">
-    <h1>Job for Students</h1>
-    <p>Submit your details and CV to apply for student jobs</p>
+<div class="navbar">
+  <h1>Job for Students</h1>
+  <p>Part-Time, Remote & Flexible Opportunities for Students</p>
+</div>
+
+<div class="main-wrapper">
+  <!-- بائیں جانب: جابز کی فہرست -->
+  <div>
+    <div class="section-title">Available Student Jobs (موجودہ جابز)</div>
+
+    <div class="job-card">
+      <h3>Part-Time Office Assistant</h3>
+      <div class="job-meta">📍 Office / On-site | ⏰ 4 Hours/Day | 💰 Rs. 15,000 - 20,000</div>
+      <div class="job-desc">Basic computer handling, file management, and assisting office staff during afternoon hours. Ideal for college/university students.</div>
+      <button class="apply-btn" onclick="selectJob('Part-Time Office Assistant')">Apply for this Job →</button>
+    </div>
+
+    <div class="job-card">
+      <h3>Data Entry Operator (Work from Home)</h3>
+      <div class="job-meta">📍 Remote / Home | ⏰ Flexible Timing | 💰 Rs. 12,000 - 18,000</div>
+      <div class="job-desc">Typing, Excel sheet updates, and online form entries. Requires basic MS Excel knowledge and a laptop/PC with internet.</div>
+      <button class="apply-btn" onclick="selectJob('Data Entry Operator')">Apply for this Job →</button>
+    </div>
+
+    <div class="job-card">
+      <h3>Social Media & Content Assistant</h3>
+      <div class="job-meta">📍 Remote / Hybrid | ⏰ Part-Time | 💰 Rs. 15,000 - 25,000</div>
+      <div class="job-desc">Managing Facebook/Instagram posts, replying to student queries, and basic Canva graphic design.</div>
+      <button class="apply-btn" onclick="selectJob('Social Media / Content Assistant')">Apply for this Job →</button>
+    </div>
+
+    <div class="job-card">
+      <h3>Home Tutor / Academy Teacher</h3>
+      <div class="job-meta">📍 Evening Shift | ⏰ 2-3 Hours/Day | 💰 Rs. 10,000 - 22,000</div>
+      <div class="job-desc">Teaching Matric & Intermediate subjects (Math, Physics, English, Computer) in evening sessions.</div>
+      <button class="apply-btn" onclick="selectJob('Home Tutor / Teaching')">Apply for this Job →</button>
+    </div>
   </div>
 
-  <form id="applicationForm">
-    <div class="form-group">
-      <label for="applicant_name">Full Name (مکمل نام)</label>
-      <input type="text" id="applicant_name" placeholder="Enter your full name" required>
-    </div>
+  <!-- دائیں جانب: سی وی جمع کروانے کا فارم -->
+  <div class="form-box" id="applySection">
+    <h2>Submit Your CV</h2>
+    <p>Fill out the form below to apply directly</p>
 
-    <div class="form-group">
-      <label for="email">Email Address (ای میل)</label>
-      <input type="email" id="email" placeholder="example@gmail.com" required>
-    </div>
+    <form id="applicationForm">
+      <div class="form-group">
+        <label for="applicant_name">Full Name (مکمل نام)</label>
+        <input type="text" id="applicant_name" placeholder="Enter your full name" required>
+      </div>
 
-    <div class="form-group">
-      <label for="mobile">Mobile / WhatsApp Number (موبائل نمبر)</label>
-      <input type="tel" id="mobile" placeholder="0300-1234567" required>
-    </div>
+      <div class="form-group">
+        <label for="email">Email Address (ای میل)</label>
+        <input type="email" id="email" placeholder="example@gmail.com" required>
+      </div>
 
-    <div class="form-group">
-      <label for="job_title">Job Category / Title (جاب منتخب کریں)</label>
-      <select id="job_title" required>
-        <option value="">-- Select a Job --</option>
-        <option value="Part-Time Office Assistant">Part-Time Office Assistant</option>
-        <option value="Data Entry Operator">Data Entry Operator</option>
-        <option value="Customer Support Representative">Customer Support Representative</option>
-        <option value="Social Media / Content Assistant">Social Media / Content Assistant</option>
-        <option value="Home Tutor / Teaching">Home Tutor / Teaching</option>
-        <option value="Other Student Job">Other Student Job</option>
-      </select>
-    </div>
+      <div class="form-group">
+        <label for="mobile">Mobile / WhatsApp Number (موبائل نمبر)</label>
+        <input type="tel" id="mobile" placeholder="0300-1234567" required>
+      </div>
 
-    <div class="form-group">
-      <label for="cv_file">Upload Your CV (PDF or Word file)</label>
-      <input type="file" id="cv_file" accept=".pdf,.doc,.docx" required>
-    </div>
+      <div class="form-group">
+        <label for="job_title">Select Job (جاب منتخب کریں)</label>
+        <select id="job_title" required>
+          <option value="">-- Choose a Job --</option>
+          <option value="Part-Time Office Assistant">Part-Time Office Assistant</option>
+          <option value="Data Entry Operator">Data Entry Operator</option>
+          <option value="Social Media / Content Assistant">Social Media / Content Assistant</option>
+          <option value="Home Tutor / Teaching">Home Tutor / Teaching</option>
+          <option value="Customer Support Representative">Customer Support Representative</option>
+          <option value="Other Student Job">Other Student Job</option>
+        </select>
+      </div>
 
-    <button type="submit" id="submitBtn">Submit Application</button>
-    <div id="statusMessage"></div>
-  </form>
+      <div class="form-group">
+        <label for="cv_file">Upload CV (PDF or Word)</label>
+        <input type="file" id="cv_file" accept=".pdf,.doc,.docx" required>
+      </div>
+
+      <button type="submit" class="submit-btn" id="submitBtn">Submit Application</button>
+      <div id="statusMessage"></div>
+    </form>
+  </div>
 </div>
 
 <script>
-  // آپ کے Supabase پروجیکٹ کی تفصیلات
-  const SUPABASE_URL = 'https://iqyelzotbfvfarhveodk.supabase.co';
+  const SUPABASE_URL = 'https://supabase.co';
   const SUPABASE_KEY = 'sb_publishable_E-0Trbbrf6c-2ZftAfyrgg_z1qukfEP';
   const supabaseClient = window.supabase.createClient(SUPABASE_URL, SUPABASE_KEY);
+
+  // جاب کارڈ پر کلک کرنے سے فارم میں جاب خود بخود منتخب ہو جائے گی
+  function selectJob(jobName) {
+    const selectBox = document.getElementById('job_title');
+    selectBox.value = jobName;
+    document.getElementById('applySection').scrollIntoView({ behavior: 'smooth' });
+  }
 
   const form = document.getElementById('applicationForm');
   const submitBtn = document.getElementById('submitBtn');
@@ -95,7 +155,6 @@
       const jobTitle = document.getElementById('job_title').value;
       const cvFile = document.getElementById('cv_file').files[0];
 
-      // 1. سی وی فائل کو Supabase Storage میں اپ لوڈ کریں
       const fileExt = cvFile.name.split('.').pop();
       const fileName = `${Date.now()}_${name.replace(/\s+/g, '_')}.${fileExt}`;
 
@@ -105,7 +164,6 @@
 
       if (uploadError) throw uploadError;
 
-      // 2. طالب علم کا ڈیٹا Supabase ٹیبل میں محفوظ کریں
       const { error: dbError } = await supabaseClient
         .from('student_applications')
         .insert([{
@@ -118,13 +176,11 @@
 
       if (dbError) throw dbError;
 
-      // کامیابی کا پیغام
       statusMessage.textContent = 'شکریہ! آپ کی درخواست اور سی وی کامیابی سے جمع ہو گئی ہے۔';
       statusMessage.className = 'success';
       form.reset();
 
     } catch (error) {
-      console.error(error);
       statusMessage.textContent = 'معذرت، کوئی مسئلہ پیش آ گیا ہے: ' + error.message;
       statusMessage.className = 'error';
     } finally {
